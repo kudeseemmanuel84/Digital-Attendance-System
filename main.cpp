@@ -6,7 +6,7 @@ using namespace std;
 void registerStudent() {
     string name, index;
 
-    ofstream file("students.txt", ios::app);
+    ofstream file("students.csv", ios::app);
 
     cout << "Enter student name: ";
     cin.ignore();
@@ -22,7 +22,7 @@ void registerStudent() {
 }
 
 void viewStudents() {
-    ifstream file("students.txt");
+    ifstream file("students.csv");
     string line;
 
     cout << "\n--- Registered Students ---\n";
@@ -36,7 +36,7 @@ void viewStudents() {
 }
 
 void searchStudent() {
-    ifstream file("students.txt");
+    ifstream file("students.csv");
     string line, searchIndex;
     bool found = false;
 
@@ -62,7 +62,7 @@ void searchStudent() {
 void markAttendance() {
     string index, status;
 
-    ofstream file("attendance.txt", ios::app);
+    ofstream file("attendance.csv", ios::app);
 
     cout << "Enter student index number: ";
     cin.ignore();
@@ -78,7 +78,7 @@ void markAttendance() {
 }
 
 void viewAttendance() {
-    ifstream file("attendance.txt");
+    ifstream file("attendance.csv");
     string line;
 
     cout << "\n--- Attendance Records ---\n";
